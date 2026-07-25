@@ -1,4 +1,14 @@
-.vscode
-./.vscode/*
-./__pycache__/*
-__pycache__
+.DS_Store
+.vscode/
+
+__pycache__/
+*.py[cod]
+
+venv/
+.venv/
+
+# Local models, facial images, and generated output
+models/
+encode_folder/
+contains_known_faces/
+matched_faces.txt
